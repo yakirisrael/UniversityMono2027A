@@ -1,0 +1,4 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/logo.png","C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/bin/DesktopGL/Images/logo.xnb","TextureProcessor","Texture2DContent",16734,311381,0.1143624
+"C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/pacman.png","C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/bin/DesktopGL/Images/pacman.xnb","TextureProcessor","Texture2DContent",14575,1048661,0.0190883
+"C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/pong-atlas.png","C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/bin/DesktopGL/Images/pong-atlas.xnb","TextureProcessor","Texture2DContent",4746,663637,0.0253666
