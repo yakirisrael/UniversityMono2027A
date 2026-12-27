@@ -1,10 +1,27 @@
-﻿using Microsoft.Xna.Framework.Graphics;
+﻿using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
 
 namespace UniversityMono2027A;
 
 public class Spritesheet
 {
-    public Texture2D texture;
-    public int columns = 1;
-    public int rows = 1;
+    public Texture2D texture { get; set; }
+    public int columns {get; set; }
+    public int rows { get; set; }
+
+
+    public Rectangle this[int x, int y]
+    {
+        get
+        {
+            return new Rectangle(
+                new Point(
+                    (int)(texture.Width * ((float)x / columns)),
+                    (int)(texture.Height * ((float)y / rows))),
+                new Point(
+                    (int)(texture.Width * (1.0f/ columns)),
+                    (int)(texture.Height * (1.0f / rows)))
+            );
+        }
+    }
 }

@@ -4,11 +4,27 @@
   <Platform>DesktopGL</Platform>
   <Config />
   <SourceFiles>
+    <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/Birds/B4_s3.png</File>
+    <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/Birds/B4_s5.png</File>
+    <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/Birds/Bird1_1.png</File>
+    <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/Birds/Bird1_3.png</File>
+    <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/Birds/Bird2 Duck_1.png</File>
+    <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/Birds/Bird2 Duck_3.png</File>
+    <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/Birds/Bird3_Egret2.png</File>
+    <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/Birds/Bird3_Egret4.png</File>
     <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/logo.png</File>
     <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/pacman.png</File>
     <File>C:/Users/yakir/RiderProjects/UniversityMono2027A/UniversityMono2027A/Content/Images/pong-atlas.png</File>
   </SourceFiles>
   <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
     <File xsi:nil="true" />
     <File xsi:nil="true" />
     <File xsi:nil="true" />

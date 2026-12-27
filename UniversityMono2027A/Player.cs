@@ -15,8 +15,6 @@ public class Player : Sprite
     public new void Start()
     {
         base.Start();
-        
-        
 
         _tm._scale = new Vector2(0.3f, 0.3f);
         _speed = 300.0f;

@@ -10,6 +10,7 @@ public class Game1 : Game
     private SpriteBatch _spriteBatch;
 
     private Player player = null;
+    private Enemy enemy = null;
     public Game1()
     {
         _graphics = new GraphicsDeviceManager(this);
@@ -33,7 +34,11 @@ public class Game1 : Game
     {
         _spriteBatch = new SpriteBatch(GraphicsDevice);
         
-        SpriteManager.AddSprite("pacman", "Images/pacman", 1, 1);
+        SpriteManager.AddSprite(
+            "pacman", "Images/pacman", 1, 1);
+        
+        SpriteManager.AddSprite(
+            "RedBird", "Images/Birds/Bird1_1", 4, 4);
         
         // TODO: use this.Content to load your game content here
 
@@ -43,7 +48,10 @@ public class Game1 : Game
     void Start()
     {
         player = new Player();
+        enemy = new Enemy();
+        
         player.Start();
+        enemy.Start();
     }
 
     protected override void Update(GameTime gameTime)
@@ -57,6 +65,7 @@ public class Game1 : Game
             (_graphics.PreferredBackBufferHeight - player._spritesheet.texture.Height) * 0.5f);
         
         player.Update(gameTime);
+        enemy.Update(gameTime);
         
         base.Update(gameTime);
     }
@@ -68,6 +77,7 @@ public class Game1 : Game
         _spriteBatch.Begin();
         
         player.Draw(_spriteBatch);
+        enemy.Draw(_spriteBatch);
         
         _spriteBatch.End();
 

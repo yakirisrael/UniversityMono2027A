@@ -38,3 +38,11 @@ C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\n
 C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\pacman.xnb
 C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\pong-atlas.xnb
 C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\obj\Debug\net9.0\UniversityMono2027A.sourcelink.json
+C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\Birds\B4_s3.xnb
+C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\Birds\B4_s5.xnb
+C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\Birds\Bird1_1.xnb
+C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\Birds\Bird1_3.xnb
+C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\Birds\Bird2 Duck_1.xnb
+C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\Birds\Bird2 Duck_3.xnb
+C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\Birds\Bird3_Egret2.xnb
+C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\Birds\Bird3_Egret4.xnb

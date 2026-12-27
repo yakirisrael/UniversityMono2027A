@@ -18,14 +18,19 @@ public class Sprite : GameObject, IDrawable
     {
         _spritesheet = SpriteManager.GetSprite(name);
     }
-    
+
+    public new void Update(GameTime gameTime)
+    {
+   
+    }
+
 
     public void Draw(SpriteBatch spriteBatch)
     {
         spriteBatch.Draw(
             _spritesheet.texture,
             _tm._position,
-             null,
+            _spritesheet[2, 2], // We stop here, we manage to get one frame of sprtitesheets
             _color,
             MathHelper.ToRadians( _tm._rotation),
             _origin,
