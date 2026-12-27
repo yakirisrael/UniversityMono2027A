@@ -8,8 +8,8 @@ public class Game1 : Game
 {
     private GraphicsDeviceManager _graphics;
     private SpriteBatch _spriteBatch;
-    
-    private Player _logo = new ();
+
+    private Player player = null;
     public Game1()
     {
         _graphics = new GraphicsDeviceManager(this);
@@ -18,6 +18,8 @@ public class Game1 : Game
         _graphics.IsFullScreen = true;
         Content.RootDirectory = "Content";
         IsMouseVisible = true;
+
+        SpriteManager._content = Content;
     }
 
     protected override void Initialize()
@@ -30,9 +32,18 @@ public class Game1 : Game
     protected override void LoadContent()
     {
         _spriteBatch = new SpriteBatch(GraphicsDevice);
-        _logo._texture = Content.Load<Texture2D>("Images/logo");
-
+        
+        SpriteManager.AddSprite("pacman", "Images/pacman", 1, 1);
+        
         // TODO: use this.Content to load your game content here
+
+        Start();
+    }
+
+    void Start()
+    {
+        player = new Player();
+        player.Start();
     }
 
     protected override void Update(GameTime gameTime)
@@ -42,10 +53,10 @@ public class Game1 : Game
             Exit();
 
         Vector2 pos = new Vector2(
-            (_graphics.PreferredBackBufferWidth - _logo._texture.Width) * 0.5f,
-            (_graphics.PreferredBackBufferHeight - _logo._texture.Height) * 0.5f);
+            (_graphics.PreferredBackBufferWidth - player._spritesheet.texture.Width) * 0.5f,
+            (_graphics.PreferredBackBufferHeight - player._spritesheet.texture.Height) * 0.5f);
         
-        _logo.Update(gameTime);
+        player.Update(gameTime);
         
         base.Update(gameTime);
     }
@@ -56,7 +67,7 @@ public class Game1 : Game
     
         _spriteBatch.Begin();
         
-        _logo.Draw(_spriteBatch);
+        player.Draw(_spriteBatch);
         
         _spriteBatch.End();
 

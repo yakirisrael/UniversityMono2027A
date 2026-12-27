@@ -37,3 +37,4 @@ C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\obj\Debug\n
 C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\logo.xnb
 C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\pacman.xnb
 C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\bin\Debug\net9.0\Content\Images\pong-atlas.xnb
+C:\Users\yakir\RiderProjects\UniversityMono2027A\UniversityMono2027A\obj\Debug\net9.0\UniversityMono2027A.sourcelink.json

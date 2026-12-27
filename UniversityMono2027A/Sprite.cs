@@ -6,21 +6,31 @@ namespace UniversityMono2027A;
 
 public class Sprite : GameObject, IDrawable
 {
-    public Texture2D _texture;
+    public Spritesheet _spritesheet;
     public Color _color = Color.White;
+    public Vector2 _origin = new (0.5f, 0.5f);
     public int _sortingOrder = 0;
+    public SpriteEffects _effects = SpriteEffects.None;
     
+
+
+    public Sprite(string name)
+    {
+        _spritesheet = SpriteManager.GetSprite(name);
+    }
+    
+
     public void Draw(SpriteBatch spriteBatch)
     {
         spriteBatch.Draw(
-            _texture,
+            _spritesheet.texture,
             _tm._position,
              null,
             _color,
             MathHelper.ToRadians( _tm._rotation),
-            Vector2.Zero,
+            _origin,
             _tm._scale,
-            SpriteEffects.None,
+            _effects,
             _sortingOrder
             );
     }

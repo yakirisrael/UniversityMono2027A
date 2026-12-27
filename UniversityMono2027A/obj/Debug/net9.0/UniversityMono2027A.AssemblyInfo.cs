@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UniversityMono2027A")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d4b5d25599c66630bfbfb5b63b0f3df790c913d4")]
 [assembly: System.Reflection.AssemblyProductAttribute("UniversityMono2027A")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UniversityMono2027A")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
